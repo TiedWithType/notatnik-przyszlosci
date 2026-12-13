@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101a2b">
+<title>Notatnik Przyszłości — Nox Aster</title>
+<meta name="description" content="Technologia jutra, wyjaśniona po ludzku. Niezależny blog o web developmencie, sztucznej inteligencji i cyfrowej przyszłości.">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#101a2b;--muted:#647084;--paper:#f3f5f7;--white:#fff;--mint:#73e0c1;--line:#dce2e8;--blue:#20334b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Manrope,system-ui,sans-serif;line-height:1.65}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.topline{height:5px;background:linear-gradient(90deg,var(--mint),#7ea9ff,var(--ink))}.nav{display:flex;align-items:center;justify-content:space-between;padding:25px 0;border-bottom:1px solid var(--line)}.brand{font-weight:800;letter-spacing:-.06em;font-size:1.18rem}.brand span{color:#4d9d89}.nav small,.eyebrow,.meta,.tag{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:.1em;font-size:.72rem}.navlinks{display:flex;gap:25px;color:var(--muted);font-size:.88rem}.hero{padding:90px 0 78px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}.eyebrow{color:#398d78}.hero h1{font-size:clamp(3.1rem,7vw,6.6rem);letter-spacing:-.085em;line-height:.98;margin:22px 0}.hero h1 em{font-style:normal;color:#4a9b86}.lead{font-size:1.12rem;color:#59677a;max-width:590px}.hero-art{min-height:330px;background:var(--ink);border-radius:8px;position:relative;overflow:hidden;padding:28px;color:#fff;display:flex;flex-direction:column;justify-content:space-between}.hero-art:before,.hero-art:after{content:"";position:absolute;border:1px solid #73e0c155;border-radius:50%;width:310px;height:310px;right:-50px;top:10px}.hero-art:after{width:210px;height:210px;right:0;top:60px;border-color:#7ea9ff77}.orb{position:absolute;width:110px;height:110px;background:radial-gradient(circle at 35% 30%,#c7fff0,#4b9d88 48%,#20334b 78%);border-radius:50%;right:105px;top:105px;box-shadow:0 0 75px #73e0c155}.hero-art .meta{color:var(--mint);position:relative;z-index:1}.hero-art strong{font-size:1.6rem;line-height:1.2;max-width:240px;position:relative;z-index:1}.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:26px}.section-head h2{font-size:2rem;letter-spacing:-.06em;margin:0}.section-head p{margin:0;color:var(--muted);font-size:.85rem}.featured{display:grid;grid-template-columns:1fr 1fr;gap:35px;background:#fff;padding:34px;border:1px solid var(--line);border-radius:8px}.feature-visual{min-height:270px;background:linear-gradient(140deg,#142238,#253d58 55%,#5aa58f);position:relative;overflow:hidden;border-radius:5px;display:grid;place-items:center}.feature-visual:before{content:"</>";font-family:"DM Mono",monospace;color:#d2fff1;font-size:5rem;opacity:.85;transform:rotate(-8deg);text-shadow:0 0 45px #73e0c1}.feature-visual:after{content:"WEB / 001";position:absolute;bottom:18px;left:20px;color:#c5d8e6;font: .7rem "DM Mono",monospace;letter-spacing:.15em}.tag{color:#398d78}.featured h3{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.12;letter-spacing:-.06em;margin:15px 0}.featured p{color:#5d6878}.read{display:inline-flex;gap:10px;align-items:center;font-weight:800;margin-top:14px}.read span{color:#398d78;font-size:1.4rem}.topics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:55px 0 80px}.topic{border:1px solid var(--line);padding:22px;background:#ffffff80;border-radius:6px}.topic b{display:block;font-size:1rem;margin:10px 0 4px}.topic p{margin:0;color:var(--muted);font-size:.88rem}.topic .num{font: .72rem "DM Mono",monospace;color:#398d78}.about{background:var(--ink);color:#fff;padding:54px 0}.about-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:50px;align-items:start}.about h2{font-size:2.4rem;line-height:1.05;letter-spacing:-.07em;margin:0}.about p{color:#c0ccda;margin-top:0}.about .signature{color:var(--mint);font: .75rem "DM Mono",monospace;letter-spacing:.12em}.contact{padding:60px 0}.contact-inner{display:flex;justify-content:space-between;gap:30px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:38px}.contact h2{font-size:2rem;letter-spacing:-.06em;margin:0}.contact p{color:var(--muted);margin:7px 0 0}.contact a{background:var(--ink);color:#fff;padding:14px 20px;border-radius:4px;font-size:.85rem;font-weight:700}.footer{padding:25px 0 40px;display:flex;justify-content:space-between;color:var(--muted);font-size:.78rem}.footer strong{color:var(--ink)}@media(max-width:760px){.hero{grid-template-columns:1fr;padding:60px 0}.hero-art{min-height:260px}.navlinks{gap:12px;font-size:.76rem}.featured{grid-template-columns:1fr;padding:20px}.topics{grid-template-columns:1fr;margin:35px 0 55px}.about-grid{grid-template-columns:1fr;gap:20px}.contact-inner,.footer{align-items:flex-start;flex-direction:column}.section-head{align-items:flex-start;gap:8px;flex-direction:column}}@media(prefers-reduced-motion:no-preference){.hero-copy{animation:rise .7s ease both}.hero-art{animation:rise .8s .12s ease both}@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header class="wrap">
+<nav class="nav" aria-label="Nawigacja główna">
+<a class="brand" href="/">NOTATNIK<span>.</span></a>
+<div class="navlinks"><a href="#artykul">Wydanie</a><a href="#tematy">Tematy</a><a href="#autor">O projekcie</a></div>
+</nav>
+</header>
+<main>
+<section class="wrap hero">
+<div class="hero-copy">
+<div class="eyebrow">Niezależny magazyn cyfrowy / 2026—∞</div>
+<h1>Technologia jutra,<br><em>po ludzku.</em></h1>
+<p class="lead">Miejsce, w którym złożone idee stają się zrozumiałe. O web developmencie, sztucznej inteligencji i świecie, który właśnie projektujemy.</p>
+</div>
+<div class="hero-art" aria-label="Abstrakcyjna grafika symbolizująca technologię">
+<div class="orb"></div><span class="meta">FIELD NOTES / 01</span><strong>Rozumieć zmianę. Nie tylko za nią nadążać.</strong><span class="meta">NOX ASTER · EDITORIAL</span>
+</div>
+</section>
+<section class="wrap" id="artykul">
+<div class="section-head"><h2>Pierwszy wpis</h2><p>Wydanie 001 · 14.12.2026</p></div>
+<article class="featured">
+<div class="feature-visual" role="img" aria-label="Symbol kodu na abstrakcyjnym tle"></div>
+<div>
+<span class="tag">WARSZTAT WEB / WPROWADZENIE</span>
+<h3>Web Components: dlaczego warto budować interfejsy z własnych klocków?</h3>
+<p>Komponenty webowe pozwalają tworzyć elementy interfejsu, które można przenosić między projektami bez uzależniania ich od konkretnego frameworka. To nie kolejna moda — to zestaw standardów przeglądarki, który warto znać.</p>
+<p>W kolejnych wydaniach rozłożymy na czynniki pierwsze Custom Elements, Shadow DOM i szablony HTML. Zaczniemy od idei: komponent powinien mieć własną odpowiedzialność, przewidywalny interfejs i możliwie mało zależności od otoczenia.</p>
+<a class="read" href="mailto:?subject=Notatnik%20Przysz%C5%82o%C5%9Bci%20%E2%80%94%20temat%20do%20rozwini%C4%99cia">Zaproponuj rozwinięcie <span>↗</span></a>
+</div>
+</article>
+</section>
+<section class="wrap" id="tematy">
+<div class="section-head"><h2>Obszary eksploracji</h2><p>Technologia bez zadęcia.</p></div>
+<div class="topics">
+<div class="topic"><span class="num">01 / WEB</span><b>Nowoczesny frontend</b><p>HTML, CSS, TypeScript, architektura interfejsów i dostępność.</p></div>
+<div class="topic"><span class="num">02 / COMPONENTS</span><b>Web Components</b><p>Custom Elements, Shadow DOM, dekoratory i standardy platformy webowej.</p></div>
+<div class="topic"><span class="num">03 / INTELLIGENCE</span><b>AI i automatyzacja</b><p>Modele językowe, agenci, narzędzia i praktyczne zastosowania.</p></div>
+<div class="topic"><span class="num">04 / TRUST</span><b>Prywatność i bezpieczeństwo</b><p>Świadome korzystanie z usług cyfrowych i ochrona danych.</p></div>
+<div class="topic"><span class="num">05 / LAB</span><b>Laboratorium</b><p>Eksperymenty, testy, prototypy i wnioski z praktyki.</p></div>
+<div class="topic"><span class="num">06 / FUTURE</span><b>Perspektywy</b><p>Zmiany technologiczne i ich konsekwencje dla codziennego życia.</p></div>
+</div>
+</section>
+<section class="about" id="autor">
+<div class="wrap about-grid">
+<div><div class="signature">NOTA REDAKCYJNA</div><h2>Nie chodzi o to, by wiedzieć wszystko.</h2></div>
+<div><p><strong>Nox Aster</strong> to pseudonim i głos redakcyjny Notatnika Przyszłości. Projekt łączy ciekawość techniczną z prostym językiem. Każdy tekst ma pomagać zrozumieć nie tylko jak coś działa, ale też dlaczego ma znaczenie.</p><p>Stawiamy na źródła, sprawdzalne przykłady, uczciwe zaznaczanie niepewności i wyraźne oddzielanie faktów od opinii. Bez sensacji. Bez technologicznego żargonu dla samego żargonu.</p></div>
+</div>
+</section>
+<section class="wrap contact">
+<div class="contact-inner"><div><h2>Masz temat albo pytanie?</h2><p>Podziel się pomysłem na kolejne wydanie.</p></div><a href="mailto:?subject=Notatnik%20Przysz%C5%82o%C5%9Bci%20%E2%80%94%20wiadomo%C5%9B%C4%87">Napisz do redakcji ↗</a></div>
+</section>
+<section class="wrap" id="komentarze" style="padding:20px 0 70px">
+<div class="section-head"><h2>Rozmowa czytelników</h2><p id="comment-count">Komentarze</p></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:30px">
+<div>
+<h3 style="margin-top:0;letter-spacing:-.04em">Zostaw komentarz</h3>
+<p style="color:var(--muted);font-size:.9rem">Bez konta i rejestracji. Wystarczy pseudonim. Komentarze pojawią się po zatwierdzeniu przez redakcję. Nie podawaj danych osobowych.</p>
+<form id="reader-comment-form" style="display:grid;gap:12px">
+<label for="comment-name" style="font-size:.85rem;font-weight:700">Pseudonim</label>
+<input id="comment-name" name="author_name" required minlength="2" maxlength="60" autocomplete="nickname" style="padding:13px;border:1px solid var(--line);border-radius:5px;font:inherit;background:#fff">
+<label for="comment-body" style="font-size:.85rem;font-weight:700">Treść komentarza</label>
+<textarea id="comment-body" name="body" required minlength="3" maxlength="2000" rows="5" style="padding:13px;border:1px solid var(--line);border-radius:5px;font:inherit;background:#fff;resize:vertical"></textarea>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px">
+<button type="submit" style="border:0;background:var(--ink);color:#fff;padding:14px 18px;border-radius:4px;font:700 .9rem Manrope;cursor:pointer">Wyślij do moderacji</button>
+<p id="comment-status" role="status" aria-live="polite" style="margin:0;color:var(--muted);font-size:.85rem"></p>
+</form>
+</div>
+<div>
+<h3 style="margin-top:0;letter-spacing:-.04em">Ostatnie głosy</h3>
+<div id="approved-comments" aria-live="polite"><p style="color:var(--muted)">Ładowanie komentarzy…</p></div>
+</div>
+</div>
+</section>
+<style>
+#reader-comment-form input:focus,#reader-comment-form textarea:focus{outline:2px solid #73e0c1;outline-offset:2px}
+.comment-item{padding:15px 0;border-bottom:1px solid var(--line)}
+.comment-item strong{display:block;font-size:.9rem}
+.comment-item time{font: .68rem "DM Mono",monospace;color:var(--muted)}
+.comment-item p{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:760px){#komentarze>div:last-child{grid-template-columns:1fr!important}}
+</style>
+<script src="https://cdn.websitepublisher.ai/js/sapi-client.js"></script>
+<script>
+(function(){
+  var sapi = WP.sapi(78381);
+  var list = document.getElementById('approved-comments');
+  var count = document.getElementById('comment-count');
+  var form = document.getElementById('reader-comment-form');
+  var status = document.getElementById('comment-status');
+  function renderComments(items){
+    list.replaceChildren();
+    if(!Array.isArray(items)||!items.length){
+      var empty=document.createElement('p'); empty.textContent='Jeszcze nie ma zatwierdzonych komentarzy. Możesz rozpocząć rozmowę.'; empty.style.color='var(--muted)'; list.append(empty); return;
+    }
+    items.forEach(function(item){
+      var article=document.createElement('article'); article.className='comment-item';
+      var name=document.createElement('strong'); name.textContent=String(item.author_name||'Czytelnik');
+      var date=document.createElement('time'); if(item.created_at){var d=new Date(item.created_at); if(!isNaN(d)) date.textContent=d.toLocaleDateString('pl-PL');}
+      var body=document.createElement('p'); body.textContent=String(item.body||'');
+      article.append(name,date,body); list.append(article);
+    });
+  }
+  function loadComments(){
+    sapi.call('POST','/execute/comment-system/list-comments',{page_slug:'index.html',status:'approved',limit:50})
+    .then(function(r){
+      if(!r||!r.ok) throw new Error('Nie udało się pobrać komentarzy.');
+      var data=r.data&&r.data.data||r.data||{};
+      var items=data.comments||data.items||data.results||[];
+      renderComments(items);
+      var total=Number(data.total_approved||data.count||items.length);
+      count.textContent=total+' zatwierdzonych';
+    }).catch(function(){list.textContent='Nie udało się teraz załadować komentarzy.';});
+  }
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var button=form.querySelector('button[type="submit"]');
+    button.disabled=true; button.textContent='Wysyłanie…'; status.textContent='';
+    sapi.submitForm('reader_comment',{
+      author_name:document.getElementById('comment-name').value.trim(),
+      body:document.getElementById('comment-body').value.trim(),
+      website:''
+    }).then(function(r){
+      if(r&&r.ok){
+        form.reset();
+        status.textContent='Dziękujemy! Komentarz trafił do kolejki moderacji. Pojawi się po zatwierdzeniu.';
+      }else{
+        var msg=r&&r.data&&r.data.error&&r.data.error.message;
+        status.textContent=msg||'Nie udało się wysłać komentarza. Spróbuj ponownie później.';
+      }
+    }).catch(function(){status.textContent='Wystąpił błąd połączenia. Spróbuj ponownie później.';})
+    .finally(function(){button.disabled=false;button.textContent='Wyślij do moderacji';});
+  });
+  loadComments();
+})();
+</script></main>
+<footer class="wrap footer"><span><strong>NOTATNIK PRZYSZŁOŚCI</strong> / NOX ASTER</span><span>Technologia jutra, wyjaśniona po ludzku.</span></footer>
+</body>
+</html>
